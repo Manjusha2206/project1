@@ -6,7 +6,7 @@ public class Guess {
 
         Random random = new Random();
         int secret = random.nextInt(100) + 1;
-        int k = 5;
+        int k = 8;
         for (int i = 1; i <= k; i++) {
             int guess = sc.nextInt();
             if (guess > secret) {
