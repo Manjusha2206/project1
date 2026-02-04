@@ -10,9 +10,9 @@ public class Guess {
         for (int i = 1; i <= k; i++) {
             int guess = sc.nextInt();
             if (guess > secret) {
-                System.out.println("Too high!");
+                System.out.println(" Guess is too high!");
             } else if (guess < secret) {
-                System.out.println("Too low!");
+                System.out.println("Guess is too low!");
             } else {
                 System.out.println("Correct Guess!");
                 return; // end the entire program
