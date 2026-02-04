@@ -14,7 +14,7 @@ public class Guess {
             } else if (guess < secret) {
                 System.out.println("Too low!");
             } else {
-                System.out.println("Correct! You guessed it!");
+                System.out.println("Correct Guess!");
                 return; // end the entire program
             }
         }
